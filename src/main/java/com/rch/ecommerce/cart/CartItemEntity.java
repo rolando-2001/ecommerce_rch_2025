@@ -1,7 +1,7 @@
 package com.rch.ecommerce.cart;
 
 
-import com.rch.ecommerce.product.ProductEntity;
+import com.rch.ecommerce.product.v1.ProductEntity;
 import com.rch.ecommerce.user.UserEntity;
 import jakarta.persistence.*;
 import lombok.*;

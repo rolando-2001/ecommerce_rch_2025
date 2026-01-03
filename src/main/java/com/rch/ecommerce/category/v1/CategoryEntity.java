@@ -1,8 +1,8 @@
-package com.rch.ecommerce.category;
+package com.rch.ecommerce.category.v1;
 
 import com.fasterxml.jackson.annotation.JsonBackReference;
 import com.rch.ecommerce.persistence.enums.EStatus;
-import com.rch.ecommerce.product.ProductEntity;
+import com.rch.ecommerce.product.v1.ProductEntity;
 import jakarta.persistence.*;
 import lombok.*;
 import org.hibernate.annotations.CreationTimestamp;

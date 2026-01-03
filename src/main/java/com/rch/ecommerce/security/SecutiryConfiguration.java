@@ -36,7 +36,7 @@ public class SecutiryConfiguration {
                 .csrf(AbstractHttpConfigurer::disable)
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers("/auth/**").permitAll()
-                        .requestMatchers(HttpMethod.GET, "/api/dish/**").permitAll()
+                        .requestMatchers("/v1/public/**").permitAll()
                         .requestMatchers(HttpMethod.GET, "/api/dish-category/**").permitAll()
                         .requestMatchers("/cart-product/**").authenticated()
                         .requestMatchers(ApiPaths.ADMIN + "/**").hasRole("ADMIN")

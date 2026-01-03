@@ -1,7 +1,7 @@
-package com.rch.ecommerce.product;
+package com.rch.ecommerce.product.v1;
 
 import com.fasterxml.jackson.annotation.JsonManagedReference;
-import com.rch.ecommerce.category.CategoryEntity;
+import com.rch.ecommerce.category.v1.CategoryEntity;
 import com.rch.ecommerce.image.ImageEntity;
 import com.rch.ecommerce.persistence.enums.EStatus;
 import jakarta.persistence.*;

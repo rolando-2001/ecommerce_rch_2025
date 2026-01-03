@@ -3,7 +3,6 @@ package com.rch.ecommerce.auth;
 
 import com.rch.ecommerce.auth.request.LoginRequest;
 import com.rch.ecommerce.auth.response.LoginResponse;
-import com.rch.ecommerce.constants.ApiPaths;
 import com.rch.ecommerce.constants.EnvConst;
 import com.rch.ecommerce.exceptions.CustomException;
 import com.rch.ecommerce.user.UserEntity;
@@ -20,7 +19,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import java.util.Collections;
+
 
 @RequiredArgsConstructor
 @RestController
@@ -90,7 +89,6 @@ public class AuthController {
             for (Cookie cookie : request.getCookies()) {
                 if (EnvConst.REFRESH_TOKEN_COOKIE_NAME.equals(cookie.getName())) {
                     var token = cookie.getValue();
-                    System.out.println("desdee refrehs----------------"+token);
                     return cookie.getValue();
                 }
             }

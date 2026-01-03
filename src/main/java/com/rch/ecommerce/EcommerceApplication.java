@@ -1,28 +1,9 @@
 package com.rch.ecommerce;
 
-import com.nimbusds.jose.JOSEException;
-import com.nimbusds.jose.jwk.RSAKey;
-import com.nimbusds.jose.jwk.gen.RSAKeyGenerator;
-import com.rch.ecommerce.category.CategoryEntity;
-import com.rch.ecommerce.category.CategoryRepository;
-import com.rch.ecommerce.persistence.enums.ERole;
-import com.rch.ecommerce.persistence.enums.EStatus;
-import com.rch.ecommerce.product.ProductEntity;
-import com.rch.ecommerce.product.ProductRepository;
-import com.rch.ecommerce.role.RoleEntity;
-import com.rch.ecommerce.role.RoleRepository;
-import com.rch.ecommerce.user.UserEntity;
-import com.rch.ecommerce.user.UserRepository;
-import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-import org.springframework.context.annotation.Bean;
 import org.springframework.data.jpa.repository.config.EnableJpaAuditing;
-import org.springframework.security.crypto.password.PasswordEncoder;
 
-import java.time.LocalDateTime;
-import java.util.List;
 
 @SpringBootApplication
 @EnableJpaAuditing
@@ -33,6 +14,8 @@ public class EcommerceApplication {
 		/*RSAKey rsaJWK = new RSAKeyGenerator(2048)
 				.keyID("123")
 				.generate();
+
+
 		System.out.println(rsaJWK.toJSONString());*/
 	}
 
@@ -97,7 +80,7 @@ public class EcommerceApplication {
 
 			productRepository.saveAll(List.of(p1, p2, p3, p4));
 		};
-	}*/
+	}
 
   /*
 	@Autowired

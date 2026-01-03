@@ -1,7 +1,7 @@
 package com.rch.ecommerce.image;
 
 import com.fasterxml.jackson.annotation.JsonBackReference;
-import com.rch.ecommerce.product.ProductEntity;
+import com.rch.ecommerce.product.v1.ProductEntity;
 import jakarta.persistence.*;
 import lombok.*;
 import org.hibernate.annotations.CreationTimestamp;

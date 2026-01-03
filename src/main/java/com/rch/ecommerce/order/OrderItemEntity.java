@@ -1,6 +1,6 @@
 package com.rch.ecommerce.order;
 
-import com.rch.ecommerce.product.ProductEntity;
+import com.rch.ecommerce.product.v1.ProductEntity;
 import jakarta.persistence.*;
 import lombok.*;
 
